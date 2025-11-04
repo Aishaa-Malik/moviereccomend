@@ -97,6 +97,8 @@ moviereccomend/
 ```
 
 
+## HOW TO CLONE
+
 1. Clone the repository
 git clone https://github.com/YOUR-USERNAME/moviereccomend.git
 cd moviereccomend
@@ -106,8 +108,9 @@ docker-compose up --build
 
 3. Open your browser
 
-Access Points
+## Access Points
 
+```bash
 Frontend -- http://localhost:3000
  -- Movie Explorer UI
 Backend API -- http://localhost:8000
@@ -116,6 +119,7 @@ API Docs -- http://localhost:8000/docs
  -- Interactive Swagger documentation
 ReDoc -- http://localhost:8000/redoc
  -- Alternative API documentation
+```
 
 Note: First run will take 2-3 minutes as Docker builds images and seeds the database.
 
@@ -140,7 +144,7 @@ docker-compose down -v
 ****************** All filtering is handled server-side (backend), not on the frontend.************
 
 Movies:-
-
+```bash
 GET /movies/ # Get all movies
 GET /movies/{id} # Get specific movie
 GET /movies/?genre=Action # Filter by genre
@@ -163,11 +167,13 @@ Genres
 GET /genres/ # Get all genres
 GET /genres/{id} # Get specific genre
 
+```
 
 ##  Database Architecture
 
 ### Entity Relationships
 
+```bash
 Movies (1) ——→ (Many) Genres [Many-to-Many via movie_genres]
 ↓
 (Many)
@@ -175,7 +181,7 @@ Movies (1) ——→ (Many) Genres [Many-to-Many via movie_genres]
 Actors (1) ←—— (Many) Movies [Many-to-Many via movie_actors]
 
 Movies (Many) ——→ (1) Directors [Many-to-One]
-
+```
 
 ## Schema 
 
